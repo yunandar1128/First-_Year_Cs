@@ -9,7 +9,7 @@ cout<<"Enter your English mark";
 cin>>eng;
 cout<<"Enter your Mathematics mark";
 cin>>math;
-cout<<"Enter your Physics mark;
+cout<<"Enter your Physics mark";
 cin>>phy;
 total=myan+eng+math+phy;
 cout<<"The total is"<<total<<endl;
