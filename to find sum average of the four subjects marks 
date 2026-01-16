@@ -1,0 +1,19 @@
+#include <iostream>
+using namespase std;
+int main()
+{
+int myam,eng,math,phy,total,sum, average;
+cout<<"Enter your Myanmar mark";
+cin>>myan;
+cout<<"Enter your English mark";
+con>>eng;
+cout<<"Enter your Mathematics mark;
+cin>>math;
+cout<<"Enter your Physics mark;
+cin>>phy;
+total=Mya+eng+math+phy;
+cout<<"The total is"<<total<<endl;
+average=total/4;
+cout<<"The average is"<<average<<endl;
+return 0;
+}
